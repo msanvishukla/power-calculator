@@ -1,0 +1,4 @@
+n = int(input("choose a number  "))
+i = int(input("choose a power to that number  "))
+ans = n ** i 
+print("Your answer is ",ans)
